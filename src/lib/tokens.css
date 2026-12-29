@@ -1,0 +1,213 @@
+:root {
+  /* Surface Colors (mapped) */
+  --surface-page: #ffffff;
+  --surface-primary: #ffffff;
+  --surface-secondary: #d0f8fd;
+  --surface-disabled: #888888;
+  --surface-muted: #e7e7e7;
+  --surface-neutral: #b0b0b0;
+  --surface-active-background: #e3effb;
+  --surface-status-success: #70d5b3;
+  --surface-status-warning: #fffc86;
+  --surface-status-error: #841717;
+  --surface-status-neutral: #b0b0b0;
+  --surface-status-info: #d0f8fd;
+  --surface-table-header: #184c61;
+  --surface-table-alt-rows: #ecfeff;
+  --surface-alert-success: #9fe3cd;
+  --surface-alert-warning: #fffc86;
+  --surface-alert-error: #f1a8a8;
+  --surface-alert-info: #6be2f5;
+  --surface-input-field: #ffffff;
+  --surface-input-disabled: #d1d1d1;
+  --surface-hover-effect: #ecfeff;
+
+  /* Button Colors (mapped) */
+  --surface-button-primary: #145b90;
+  --surface-button-primary-hover: #164164;
+  --surface-button-disabled: #e7e7e7;
+  --surface-button-secondary: #b0b0b0;
+  --surface-button-secondary-hover: #888888;
+  --surface-button-success: #40c79a;
+  --surface-button-success-hover: #0d9467;
+  --surface-button-destructive: #ea7d7d;
+  --surface-button-destructive-hover: #dc2626;
+
+  /* Text Colors (mapped) */
+  --text-headings: #0b394d;
+  --text-body: #262626;
+  --text-secondary: #454545;
+  --text-placeholder: #5d5d5d;
+  --text-disabled: #4d4d4d;
+  --text-table-header: #ffffff;
+  --text-input-disabled: #888888;
+  --text-action: #144d78;
+  --text-action-hover: #0b1d2d;
+  --text-success: #03251a;
+  --text-warning: #74470f;
+  --text-error: #580f0f;
+  --text-info: #184c61;
+  --text-on-button: #f6f6f6;
+  --text-on-button-hover: #f6f6f6;
+  --text-on-button-secondary: #000000;
+  --text-on-button-disabled: #b0b0b0;
+  --text-on-button-destructive: #000000;
+  --text-on-button-success: #2c0808;
+  --text-on-status-success: #064a34;
+  --text-on-status-warning: #74470f;
+  --text-on-status-error: #ffffff;
+  --text-on-status-info: #184c61;
+  --text-on-status-neutral: #262626;
+  --text-on-active: #000000;
+
+  /*Icon Colors (mapped)*/
+  --icon-primary: #262626;
+  --icon-secondary: #4d4d4d;
+  --icon-disabled: #888888;
+  --icon-muted: #d1d1d1;
+  --icon-action: #144d78;
+  --icon-action-destructive: #dc2626;
+  --icon-success: #40c79a;
+  --icon-warning: #d19c00;
+  --icon-error: #dc2626;
+  --icon-info: #11708d;
+  --icon-success-on-primary: #10b981;
+  --icon-destructive-on-primary: #b01e1e;
+  --icon-on-button: #e3effb;
+  --icon-on-button-secondary: #000000;
+  --icon-on-success: #064a34;
+  --icon-on-warning: #89560a;
+  --icon-on-error: #841717;
+  --icon-on-info: #175b73;
+  --icon-on-destructive: #580f0f;
+  --icon-on-disabled: #b0b0b0;
+  --icon-on-table-header: #f6f6f6;
+  --icon-on-active: #262626;
+
+  /*Border Colors (mapped)*/
+  --border-primary: #d0f8fd;
+  --border-input: #d1d1d1;
+  --border-disabled: #d1d1d1;
+  --border-divider: #3d3d3d;
+  --border-divider-muted: #d1d1d1;
+  --border-alert-success: #0a6f4d;
+  --border-alert-warning: #a66f02;
+  --border-alert-error: #580f0f;
+  --border-alert-info: #11708d;
+  --border-action: #62b4e7;
+  --border-action-hover: #1771b2;
+  --border-action-focus: #0baecf;
+  --border-action-error: #dc2626;
+  --border-active: #258fd2;
+  --border-status-info: #a7effa;
+  --border-status-success: #0d9467;
+  --border-status-warning: #ffe30d;
+  --border-status-error: #dc2626;
+  --border-status-neutral: #888888;
+}
+
+[data-theme="dark"] {
+  /* Surface Colors (mapped) */
+  --surface-page: #082835;
+  --surface-primary: #0b394d;
+  --surface-secondary: #184c61;
+  --surface-disabled: #4d4d4d;
+  --surface-muted: #454545;
+  --surface-neutral: #6d6d6d;
+  --surface-active-background: #8ac6ef;
+  --surface-status-success: #064a34;
+  --surface-status-warning: #ffd400;
+  --surface-status-error: #e35151;
+  --surface-status-neutral: #5d5d5d;
+  --surface-status-info: #11708d;
+  --surface-table-header: #a7effa;
+  --surface-table-alt-rows: #184c61;
+  --surface-alert-success: #064a34;
+  --surface-alert-warning: #74470f;
+  --surface-alert-error: #841717;
+  --surface-alert-info: #175b73;
+  --surface-input-field: #184c61;
+  --surface-input-disabled: #5d5d5d;
+  --surface-hover-effect: #184c61;
+
+  /*Surface Button Colors (mapped)*/
+  --surface-button-primary: #62b4e7;
+  --surface-button-primary-hover: #1771b2;
+  --surface-button-disabled: #888888;
+  --surface-button-secondary: #4d4d4d;
+  --surface-button-success: #0a6f4d;
+  --surface-button-success-hover: #064a34;
+  --surface-button-destructive: #841717;
+  --surface-button-destructive-hover: #580f0f;
+
+  /* Text Colors (mapped) */
+  --text-headings: #ecfeff;
+  --text-body: #f6f6f6;
+  --text-secondary: #d1d1d1;
+  --text-placeholder: #888888;
+  --text-disabled: #888888;
+  --text-table-header: #262626;
+  --text-input-disabled: #d1d1d1;
+  --text-action: #8ac6ef;
+  --text-action-hover: #f2f8fd;
+  --text-success: #cff1e6;
+  --text-warning: #ffffe7;
+  --text-error: #f8d4d4;
+  --text-info: #ecfeff;
+  --text-on-button: #000000;
+  --text-on-button-hover: #f6f6f6;
+  --text-on-button-secondary: #ffffff;
+  --text-on-button-disabled: #d1d1d1;
+  --text-on-button-destructive: #fceaea;
+  --text-on-button-success: #e8f8f3;
+  --text-on-status-success: #ffffff;
+  --text-on-status-warning: #000000;
+  --text-on-status-error: #2c0808;
+  --text-on-status-info: #ecfeff;
+  --text-on-status-neutral: #f6f6f6;
+  --text-on-active: #262626;
+
+  /*Icon Colors (mapped)*/
+  --icon-primary: #ffffff;
+  --icon-secondary: #d1d1d1;
+  --icon-disabled: #6d6d6d;
+  --icon-muted: #4d4d4d;
+  --icon-action: #8ac6ef;
+  --icon-action-destructive: #f1a8a8;
+  --icon-success: #70d5b3;
+  --icon-warning: #feffc1;
+  --icon-error: #f1a8a8;
+  --icon-info: #d0f8fd;
+  --icon-on-button: #164164;
+  --icon-on-button-secondary: #f6f6f6;
+  --icon-on-success: #cff1e6;
+  --icon-on-warning: #fffc86;
+  --icon-on-error: #f1a8a8;
+  --icon-on-info: #a7effa;
+  --icon-on-destructive: #f1a8a8;
+  --icon-on-disabled: #b0b0b0;
+  --icon-on-table-header: #3d3d3d;
+  --icon-success-on-primary: #9fe3cd;
+  --icon-destructive-on-primary: #f8d4d4;
+
+  /*Border Colors (mapped)*/
+  --border-primary: #175b73;
+  --border-input: #888888;
+  --border-disabled: #b0b0b0;
+  --border-divider: #f6f6f6;
+  --border-divider-muted: #5d5d5d;
+  --border-alert-success: #9fe3cd;
+  --border-alert-warning: #fffc86;
+  --border-alert-error: #f8d4d4;
+  --border-alert-info: #a7effa;
+  --border-action: #258fd2;
+  --border-action-hover: #8ac6ef;
+  --border-action-focus: #27cbe9;
+  --border-action-error: #e35151;
+  --border-active: #c1e0f6;
+  --border-status-info: #0c8bae;
+  --border-status-success: #0a6f4d;
+  --border-status-warning: #fff241;
+  --border-status-error: #ea7d7d;
+  --border-status-neutral: #6d6d6d;
+}
