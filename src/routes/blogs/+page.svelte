@@ -7,9 +7,9 @@
 <h1 class="text-center">Blog Page</h1>
 
 <article>
-  <h2>
+  <p class="text-2xl">
     <time datetime="2026-12-29">December 29 2026 </time>
-  </h2>
+  </p>
   <p>
     Today I started a daily journal to jot down what I learned, or maybe even
     relearned at work. Also started a Clojure journey.
@@ -71,5 +71,20 @@
     Keywords! They are a distinct data type in Clojure, commonly used as keys in
     maps. <br />
     Example: <code>&#123;:name "Althea" :age 30&#125;</code>
+  </p>
+</article>
+
+<article>
+  <p class="text-2xl"><time datetime="2026-12-30">December 30 2026</time></p>
+  <a
+    href="https://docs.github.com/en/get-started/start-your-journey/deploying-your-website-automatically"
+    >Automatic Deployment to Github Pages</a
+  >
+  <p>
+    Setting up the automatic deployment to keep my site up to date was simple,
+    following the guide I found on github.<br />
+    The only hiccup that occurred; was the svelte starter template I had used to
+    create this repo; was expecting a server. GitHub Pages host static websites,
+    so I had to adjust the setup accordingly.
   </p>
 </article>
