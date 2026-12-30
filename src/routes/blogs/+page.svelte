@@ -90,4 +90,49 @@
     Also learned, to be careful when quickly setting up rulesets to protect branches
     and block yourself from your own repo, lol.
   </p>
+  <p>
+    Went back to learning Clojure; by starting to work through <a
+      href="http://clojurekoans.com/"
+    >
+      Clojure Koan</a
+    >. Decided it was better to start actually trying to code it up; versus just
+    continuing to read about it <br />
+    At first, I was not quite sure what is was asking of me and I took some of it
+    too literally.
+  </p>
+
+  <pre><code
+      >"We shall contemplate truth by testing reality, via equality"
+  (= __ true)</code
+    ></pre>
+  <br />
+  Was the first task; and the rest followed suite; of having to fill in the blank.
+  <br />
+  After staring at it took long, decided to go back to some of the notes I had read
+  about syntax for Clojure. It reminded me of the prefix notation that I needed to
+  start getting used to. That this code was basically asking. <br /> "Are the
+  two values/expressions in these parenthesis equal to each other" <br />
+  <ul>
+    Some examples that made the test pass:
+    <li><code>(= (neg? -3) true)</code></li>
+    <li><code>(= true true)</code></li>
+  </ul>
+  <p>
+    What was fun to learn, is how many values/expressions you could put into it
+    and it work the same <code>(= 2 2 2 2 2 2)</code> Is asking if all those things
+    are equal
+  </p>
+  <p>All about strings, was the next file to work through</p>
+  <p>
+    While some of the verbiage was not quite the same, a lot of it was very
+    similar to how JavaScript treats strings and how you can manipulate or get
+    data from it
+  </p>
+  <ul>
+    Examples
+    <li><code>string/join</code></li>
+    <li><code>string/includes?</code></li>
+    <li><code>string/upper-case</code></li>
+    <li><code>subs</code> has the same functionality as <code>slice</code></li>
+  </ul>
 </article>
