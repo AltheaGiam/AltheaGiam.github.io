@@ -15,7 +15,7 @@
     relearned at work. Also started a Clojure journey.
   </p>
   <br />
-  <h3>Basics of clojure; as compared to JavaScript</h3>
+  <p>Basics of clojure; as compared to JavaScript</p>
   <p>
     Clojure is in a family of languages called Lisp (List Processing); it is
     primarily a functional programming language
@@ -86,5 +86,8 @@
     The only hiccup that occurred; was the svelte starter template I had used to
     create this repo; was expecting a server. GitHub Pages host static websites,
     so I had to adjust the setup accordingly.
+    <br />
+    Also learned, to be careful when quickly setting up rulesets to protect branches
+    and block yourself from your own repo, lol.
   </p>
 </article>
