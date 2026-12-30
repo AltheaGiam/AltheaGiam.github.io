@@ -1,7 +1,31 @@
+import { page_data } from "@mdsvex/plugin-page-data";
+import { external_links } from "@mdsvex/plugin-external-links";
+import { toc } from "@mdsvex/plugin-toc";
+import { anchors } from "@mdsvex/plugin-anchors";
+import { figures } from "@mdsvex/plugin-figures";
+import { code_blocks } from "@mdsvex/plugin-code-blocks";
+import { emoji } from "@mdsvex/plugin-emoji";
+import { mdsvex } from "mdsvex";
 import tailwindcss from "@tailwindcss/vite";
 import { sveltekit } from "@sveltejs/kit/vite";
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  plugins: [tailwindcss(), sveltekit()],
+  plugins: [
+    mdsvex({
+      heading_ids: true,
+      unwrap_images: true,
+      plugins: [
+        emoji(),
+        code_blocks(),
+        figures(),
+        anchors(),
+        toc(),
+        external_links(),
+        page_data(),
+      ],
+    }),
+    tailwindcss(),
+    sveltekit(),
+  ],
 });

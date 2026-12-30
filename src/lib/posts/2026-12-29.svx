@@ -1,0 +1,64 @@
+---
+title: Starting my Clojure journey
+date: 2026-12-29
+---
+
+## December 29, 2026
+
+
+Today I started a daily journal to jot down what I learned, or maybe even
+relearned at work. Also started a Clojure journey.
+
+### Basics of clojure; as compared to JavaScript
+
+Clojure is in a family of languages called Lisp (List Processing); it is
+primarily a functional programming language
+
+Some obvious differences; parenthesis and prefix notation.
+
+JavaScript has parenthesis of course; but not quite like how Clojure uses it.
+
+For example: A simple JavaScript function: `add(2,3)`  
+Now in Clojure: `(add 2 3)`
+
+Bigger example: JavaScript:
+
+```javascript
+function add(a,b) {
+  return a + b;
+}
+```
+
+Clojure:
+
+```clojure
+(defn add [a b]
+  (+ a b))
+```
+
+Different syntax is of course to be expected and will have to be learned. Such
+as declaring variables.
+
+JavaScript: `const name = "Althea";`  
+Clojure: `(def name "Althea")`
+
+Luckily, some things are familiar like `let` for local variables.  
+Not so luckily...how it's used (not why) syntax wise will also have to take
+some adjustment
+
+JavaScript: `const x = 5; const y = 10; console.log(x + y);`
+
+Clojure: `(let[x 5 y 10](println( + x y)))`  
+Where did that return run off to? Sort of like arrow function in JavaScript;
+Clojure automatically returns the value of the last evaluated expression.
+
+Freedom from semicolons! Just kidding; they are used for starting comments
+in Clojure, much like the double backslash for JavaScript
+
+Clojure shouldn't be coded on an empty stomach either; since kebab-case is
+the style of choice  
+Example: `my-variable-name`
+
+Keywords! They are a distinct data type in Clojure, commonly used as keys in
+maps.  
+Example: `{:name "Althea" :age 30}`

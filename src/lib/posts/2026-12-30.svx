@@ -1,0 +1,55 @@
+---
+title: GitHub Pages and Clojure Koans
+date: 2026-12-30
+---
+
+## December 30, 2026
+
+### [Automatic Deployment to GitHub Pages](https://docs.github.com/en/get-started/start-your-journey/deploying-your-website-automatically)
+
+Setting up the automatic deployment to keep my site up to date was simple, following the guide I found on GitHub.
+
+The only hiccup was that the Svelte starter template I had used to create this repo was expecting a server. GitHub Pages hosts static websites, so I had to adjust the setup accordingly.
+
+Also learned to be careful when quickly setting up rulesets to protect branches so you don't block yourself from your own repo, lol.
+
+### Clojure Koans
+
+Went back to learning Clojure by starting to work through [Clojure Koans](http://clojurekoans.com/).
+Decided it was better to start actually trying to code it up versus just continuing to read about it.
+
+At first, I was not quite sure what it was asking of me and I took some of it too literally. The first file I needed to work through was about learning equalities
+
+#### Equalities
+
+```clojure
+"We shall contemplate truth by testing reality, via equality"
+(= __ true)
+```
+
+That was the first task, and the rest followed suit. I had to fill in the blank.
+
+After staring at it too long, I decided to go back to some of the notes I had read about syntax for Clojure. It reminded me of the prefix notation that I needed to
+start getting used to. This code was basically asking:
+
+> Are the two values/expressions in these parentheses equal to each other?
+
+Some examples that made the test pass:
+
+- `(= (neg? -3) true)`
+- `(= true true)`
+
+What was fun to learn is how many values/expressions you could put into it and have it work the same. `(= 2 2 2 2 2 2)` is asking if all those things are equal.
+
+#### All about strings
+
+All about strings was the next file to work through.
+
+While some of the verbiage was not quite the same, a lot of it was very similar to how JavaScript treats strings and how you can manipulate or get data from them.
+
+Examples:
+
+- `string/join`
+- `string/includes?`
+- `string/upper-case`
+- `subs` has the same functionality as `slice`

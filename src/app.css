@@ -38,9 +38,41 @@
     margin-bottom: 1rem;
   }
 
-  code {
-    background: var(--surface-muted);
+  /* Inline code */
+  :not(pre) > code {
+    background-color: var(--surface-muted);
+    color: var(--text-body);
+    font-family: "Fira Mono", monospace;
+    font-size: 0.9em;
     padding: 0.2rem 0.4rem;
     border-radius: 0.25rem;
+  }
+
+  .code-block {
+    width: 750px;
+    max-width: 100%;
+  }
+
+  /* Multiline code blocks */
+  pre {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    padding: 1rem;
+    padding-right: 3rem;
+    margin: 1rem 0;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+    line-height: 1.6;
+    tab-size: 2;
+  }
+
+  /* Code inside multiline blocks */
+  pre code {
+    background-color: transparent;
+    color: inherit;
+    font-family: "Fira Mono", monospace;
+    font-size: 0.9rem;
+    padding: 0;
+    border-radius: 0;
   }
 }
