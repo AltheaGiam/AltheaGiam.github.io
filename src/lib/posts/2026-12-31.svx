@@ -1,0 +1,15 @@
+---
+title: List, Vectors and Sets
+date: 2026-12-31
+---
+
+## December 31 2026
+Went through the Clojure Koans for Lists, Vector and Sets
+
+
+They remind me of JavaScript arrays; in style and very similar functions.
+
+Lists: store a list of values inside parenthesis.
+Vectors: Def look the most like an array, with their square brackets. 
+Sets:  'Removes' duplicate values from a list/vector
+
