@@ -1,6 +1,7 @@
 <script lang="ts">
   import December29 from "$lib/posts/2026-12-29.svx";
   import December30 from "$lib/posts/2026-12-30.svx";
+  import December31 from "$lib/posts/2026-12-31.svx";
 </script>
 
 <svelte:head>
@@ -17,4 +18,8 @@
 
 <article>
   <December30 />
+</article>
+
+<article>
+  <December31 />
 </article>
